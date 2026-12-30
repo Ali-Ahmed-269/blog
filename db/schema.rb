@@ -1,18 +1,19 @@
-ActiveRecord::Schema[7.2].define(version: 2026_12_30_105248) do
+ActiveRecord::Schema.define(version: 20261230112500) do
+
   create_table "comments", force: :cascade do |t|
-    t.integer "post_id", null: false
-    t.text "body"
+    t.integer  "post_id"
+    t.text     "body"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
-    t.index ["post_id"], name: "index_comments_on_post_id"
   end
+
+  add_index "comments", ["post_id"], name: "index_comments_on_post_id"
 
   create_table "posts", force: :cascade do |t|
-    t.string "title"
-    t.text "body"
+    t.string   "title"
+    t.text     "body"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
 
-  add_foreign_key "comments", "posts"
 end

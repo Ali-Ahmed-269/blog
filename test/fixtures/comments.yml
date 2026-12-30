@@ -3,5 +3,5 @@ one:
   body: MyText
 
 two:
-  post: two
+  post: one
   body: MyText

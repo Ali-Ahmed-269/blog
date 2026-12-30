@@ -1,10 +1,5 @@
-source "https://rubygems.org"
+source 'https://rubygems.org'
 
-ruby ">= 3.2.0"
-
-gem "rails", "~> 7.2.2", ">= 7.2.2.1"
-gem "propshaft"
-gem "sqlite3", ">= 1.4"
-gem "puma", ">= 5.0"
-
-gem "tzinfo-data", platforms: %i[ windows jruby ]
+gem 'rails', '4.2.11.3'
+gem 'sqlite3', '~> 1.3.13'
+gem 'jbuilder', '~> 2.9.1'

@@ -1,23 +1,8 @@
 /.bundle
 
-/.env*
-!/.env*.erb
+/db/*.sqlite3
+/db/*.sqlite3-journal
 
 /log/*
-/tmp/*
 !/log/.keep
-!/tmp/.keep
-
-/tmp/pids/*
-!/tmp/pids/
-!/tmp/pids/.keep
-
-/storage/*
-!/storage/.keep
-/tmp/storage/*
-!/tmp/storage/
-!/tmp/storage/.keep
-
-/public/assets
-
-/config/master.key
+/tmp

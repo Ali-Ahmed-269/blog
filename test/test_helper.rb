@@ -1,12 +1,8 @@
-ENV["RAILS_ENV"] ||= "test"
-require_relative "../config/environment"
-require "rails/test_help"
+ENV['RAILS_ENV'] ||= 'test'
+require File.expand_path('../../config/environment', __FILE__)
+require 'rails/test_help'
 
-module ActiveSupport
-  class TestCase
-    parallelize(workers: :number_of_processors)
+class ActiveSupport::TestCase
+  fixtures :all
 
-    fixtures :all
-
-  end
 end
